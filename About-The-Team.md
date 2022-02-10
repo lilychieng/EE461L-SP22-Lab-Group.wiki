@@ -10,4 +10,6 @@ Active Members:
 * Hamza Shaikh
 * Sofia Kardonik
 * Nicky Dahl
+* Nicholas Chan
+* Matthew Vu
 
