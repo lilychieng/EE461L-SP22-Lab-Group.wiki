@@ -169,20 +169,15 @@ _Data Management_
 
 Data flow sketch: API calls, database to application, application to end user
 
-![](https://i.ibb.co/tHtnnX4/Blank-diagram.png)
-
-
-
+<a href="https://ibb.co/3kTHRRt"><img src="https://i.ibb.co/pn1phhC/Blank-diagram-1.png" alt="Blank-diagram-1" border="0"></a>
 
 * Username/Password
 * Resource Management, Data Management 
-* 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/hKFPP8N/gui4.png" alt="gui4" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/BL5KtM0/gui3.png" alt="gui3" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/k8tZJmN/gui2.png" alt="gui2" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KLGhnd9/gui1.png" alt="gui1" border="0"></a>
-<a href="https://ibb.co/dfqXXgr"><img src="https://i.ibb.co/K5kBBwX/Blank-diagram.png" alt="Blank-diagram" border="0"></a>
 
 
 
