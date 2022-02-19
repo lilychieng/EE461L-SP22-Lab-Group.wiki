@@ -253,26 +253,26 @@ API calls, database to application, application to end-user.
 _Log-in Area:_
 
 
-    
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/hKFPP8N/gui4.png" alt="gui4" border="0"></a>
-
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/BL5KtM0/gui3.png" alt="gui3" border="0"></a>
-
-
-_Project Management & Creation:_
-
-
-    
-
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/k8tZJmN/gui2.png" alt="gui2" border="0"></a>
 
 
 
     
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/KLGhnd9/gui1.png" alt="gui1" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KLGhnd9/gui1.png" alt="gui1" border="0"></a>    
+
+
+
+
+_Project Management & Creation:_
+
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/hKFPP8N/gui4.png" alt="gui4" border="0"></a>
+
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/BL5KtM0/gui3.png" alt="gui3" border="0"></a>    
+
+
 
 
 
